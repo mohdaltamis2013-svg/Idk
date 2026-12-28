@@ -1,0 +1,6 @@
+{
+  "name": "Emerald City: Seattle",
+  "description": "A 3D open-world action game set in Seattle featuring the Space Needle, Mount Rainier, Elliott Bay, drivable cars, flyable planes and helicopters, weapons, wanted stars, and a full 6-mission story mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
